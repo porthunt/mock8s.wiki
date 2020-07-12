@@ -1,0 +1,14 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_ingress`|:x:|
+|`delete_collection_namespaced_ingress`|:x:|
+|`delete_namespaced_ingress`|:x:|
+|`get_api_resources`|:x:|
+|`list_ingress_for_all_namespaces`|:x:|
+|`list_namespaced_ingress`|:x:|
+|`patch_namespaced_ingress`|:x:|
+|`patch_namespaced_ingress_status`|:x:|
+|`read_namespaced_ingress`|:x:|
+|`read_namespaced_ingress_status`|:x:|
+|`replace_namespaced_ingress`|:x:|
+|`replace_namespaced_ingress_status`|:x:|
