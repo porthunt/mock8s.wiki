@@ -1,0 +1,10 @@
+|method|supported?|
+|---|---|
+|`create_audit_sink`|:x:
+|`delete_audit_sink`|:x:
+|`delete_collection_audit_sink`|:x:
+|`get_api_resources`|:x:
+|`list_audit_sink`|:x:
+|`patch_audit_sink`|:x:
+|`read_audit_sink`|:x:
+|`replace_audit_sink`|:x:
