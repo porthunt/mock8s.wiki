@@ -1,0 +1,11 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_event`|:x:|
+|`delete_collection_namespaced_event`|:x:|
+|`delete_namespaced_event`|:x:|
+|`get_api_resources`|:x:|
+|`list_event_for_all_namespaces`|:x:|
+|`list_namespaced_event`|:x:|
+|`patch_namespaced_event`|:x:|
+|`read_namespaced_event`|:x:|
+|`replace_namespaced_event`|:x:|
