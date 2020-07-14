@@ -1,0 +1,11 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_lease`|:x:|
+|`delete_collection_namespaced_lease`|:x:|
+|`delete_namespaced_lease`|:x:|
+|`get_api_resources`|:x:|
+|`list_lease_for_all_namespaces`|:x:|
+|`list_namespaced_lease`|:x:|
+|`patch_namespaced_lease`|:x:|
+|`read_namespaced_lease`|:x:|
+|`replace_namespaced_lease`|:x:|
