@@ -1,0 +1,14 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_horizontal_pod_autoscaler`|:x:|
+|`delete_collection_namespaced_horizontal_pod_autoscaler`|:x:|
+|`delete_namespaced_horizontal_pod_autoscaler`|:x:|
+|`get_api_resources`|:x:|
+|`list_horizontal_pod_autoscaler_for_all_namespaces`|:x:|
+|`list_namespaced_horizontal_pod_autoscaler`|:x:|
+|`patch_namespaced_horizontal_pod_autoscaler`|:x:|
+|`patch_namespaced_horizontal_pod_autoscaler_status`|:x:|
+|`read_namespaced_horizontal_pod_autoscaler`|:x:|
+|`read_namespaced_horizontal_pod_autoscaler_status`|:x:|
+|`replace_namespaced_horizontal_pod_autoscaler`|:x:|
+|`replace_namespaced_horizontal_pod_autoscaler_status`|:x:|
