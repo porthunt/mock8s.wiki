@@ -1,0 +1,13 @@
+|method|supported?|
+|---|---|
+|`create_custom_resource_definition`|:x:|
+|`delete_collection_custom_resource_definition`|:x:|
+|`delete_custom_resource_definition`|:x:|
+|`get_api_resources`|:x:|
+|`list_custom_resource_definition`|:x:|
+|`patch_custom_resource_definition`|:x:|
+|`patch_custom_resource_definition_status`|:x:|
+|`read_custom_resource_definition`|:x:|
+|`read_custom_resource_definition_status`|:x:|
+|`replace_custom_resource_definition`|:x:|
+|`replace_custom_resource_definition_status`|:x:|
