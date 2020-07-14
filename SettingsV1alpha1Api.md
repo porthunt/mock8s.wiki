@@ -1,0 +1,11 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_pod_preset`|:x:|
+|`delete_collection_namespaced_pod_preset`|:x:|
+|`delete_namespaced_pod_preset`|:x:|
+|`get_api_resources`|:x:|
+|`list_namespaced_pod_preset`|:x:|
+|`list_pod_preset_for_all_namespaces`|:x:|
+|`patch_namespaced_pod_preset`|:x:|
+|`read_namespaced_pod_preset`|:x:|
+|`replace_namespaced_pod_preset`|:x:|
