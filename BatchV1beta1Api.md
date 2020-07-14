@@ -1,0 +1,14 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_cron_job`|:x:|
+|`delete_collection_namespaced_cron_job`|:x:|
+|`delete_namespaced_cron_job`|:x:|
+|`get_api_resources`|:x:|
+|`list_cron_job_for_all_namespaces`|:x:|
+|`list_namespaced_cron_job`|:x:|
+|`patch_namespaced_cron_job`|:x:|
+|`patch_namespaced_cron_job_status`|:x:|
+|`read_namespaced_cron_job`|:x:|
+|`read_namespaced_cron_job_status`|:x:|
+|`replace_namespaced_cron_job`|:x:|
+|`replace_namespaced_cron_job_status`|:x:|
