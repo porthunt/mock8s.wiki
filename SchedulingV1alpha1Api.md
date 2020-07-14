@@ -1,0 +1,10 @@
+|method|supported?|
+|---|---|
+|`create_priority_class`|:x:|
+|`delete_collection_priority_class`|:x:|
+|`delete_priority_class`|:x:|
+|`get_api_resources`|:x:|
+|`list_priority_class`|:x:|
+|`patch_priority_class`|:x:|
+|`read_priority_class`|:x:|
+|`replace_priority_class`|:x:|
