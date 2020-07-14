@@ -1,0 +1,10 @@
+|method|supported?|
+|---|---|
+|`create_runtime_class`|:x:|
+|`delete_collection_runtime_class`|:x:|
+|`delete_runtime_class`|:x:|
+|`get_api_resources`|:x:|
+|`list_runtime_class`|:x:|
+|`patch_runtime_class`|:x:|
+|`read_runtime_class`|:x:|
+|`replace_runtime_class`|:x:|
