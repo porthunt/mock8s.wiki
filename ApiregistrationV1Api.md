@@ -1,0 +1,13 @@
+|method|supported?|
+|---|---|
+|`create_api_service`|:x:|
+|`delete_api_service`|:x:|
+|`delete_collection_api_service`|:x:|
+|`get_api_resources`|:x:|
+|`list_api_service`|:x:|
+|`patch_api_service`|:x:|
+|`patch_api_service_status`|:x:|
+|`read_api_service`|:x:|
+|`read_api_service_status`|:x:|
+|`replace_api_service`|:x:|
+|`replace_api_service_status`|:x:|
