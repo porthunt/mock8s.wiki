@@ -1,0 +1,10 @@
+|method|supported?|
+|---|---|
+|`create_volume_attachment`|:x:|
+|`delete_collection_volume_attachment`|:x:|
+|`delete_volume_attachment`|:x:|
+|`get_api_resources`|:x:|
+|`list_volume_attachment`|:x:|
+|`patch_volume_attachment`|:x:|
+|`read_volume_attachment`|:x:|
+|`replace_volume_attachment`|:x:|
