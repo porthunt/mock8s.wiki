@@ -61,4 +61,4 @@
 |`replace_namespaced_replica_set_status`|:x:|
 |`replace_namespaced_stateful_set`|:x:|
 |`replace_namespaced_stateful_set_scale`|:x:|
-|`replace_namespaced_stateful_set_status|:x:|
+|`replace_namespaced_stateful_set_status`|:x:|
