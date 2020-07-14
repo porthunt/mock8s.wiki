@@ -1,0 +1,17 @@
+|method|supported?|
+|---|---|
+|`create_mutating_webhook_configuration`|:x:|
+|`create_validating_webhook_configuration`|:x:|
+|`delete_collection_mutating_webhook_configuration`|:x:|
+|`delete_collection_validating_webhook_configuration`|:x:|
+|`delete_mutating_webhook_configuration`|:x:|
+|`delete_validating_webhook_configuration`|:x:|
+|`get_api_resources`|:x:|
+|`list_mutating_webhook_configuration`|:x:|
+|`list_validating_webhook_configuration`|:x:|
+|`patch_mutating_webhook_configuration`|:x:|
+|`patch_validating_webhook_configuration`|:x:|
+|`read_mutating_webhook_configuration`|:x:|
+|`read_validating_webhook_configuration`|:x:|
+|`replace_mutating_webhook_configuration`|:x:|
+|`replace_validating_webhook_configuration`|:x:| 
