@@ -1,0 +1,14 @@
+|method|supported?|
+|---|---|
+|`create_certificate_signing_request`|:x:|
+|`delete_certificate_signing_request`|:x:|
+|`delete_collection_certificate_signing_request`|:x:|
+|`get_api_resources`|:x:|
+|`list_certificate_signing_request`|:x:|
+|`patch_certificate_signing_request`|:x:|
+|`patch_certificate_signing_request_status`|:x:|
+|`read_certificate_signing_request`|:x:|
+|`read_certificate_signing_request_status`|:x:|
+|`replace_certificate_signing_request`|:x:|
+|`replace_certificate_signing_request_approval`|:x:|
+|`replace_certificate_signing_request_status`|:x:|
