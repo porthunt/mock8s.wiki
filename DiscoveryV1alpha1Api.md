@@ -1,0 +1,11 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_endpoint_slice`|:x:|
+|`delete_collection_namespaced_endpoint_slice`|:x:|
+|`delete_namespaced_endpoint_slice`|:x:|
+|`get_api_resources`|:x:|
+|`list_endpoint_slice_for_all_namespaces`|:x:|
+|`list_namespaced_endpoint_slice`|:x:|
+|`patch_namespaced_endpoint_slice`|:x:|
+|`read_namespaced_endpoint_slice`|:x:|
+|`replace_namespaced_endpoint_slice`|:x:|
