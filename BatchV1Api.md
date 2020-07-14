@@ -1,0 +1,14 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_job`|:x:|
+|`delete_collection_namespaced_job`|:x:|
+|`delete_namespaced_job`|:x:|
+|`get_api_resources`|:x:|
+|`list_job_for_all_namespaces`|:x:|
+|`list_namespaced_job`|:x:|
+|`patch_namespaced_job`|:x:|
+|`patch_namespaced_job_status`|:x:|
+|`read_namespaced_job`|:x:|
+|`read_namespaced_job_status`|:x:|
+|`replace_namespaced_job`|:x:|
+|`replace_namespaced_job_status`|:x:|
