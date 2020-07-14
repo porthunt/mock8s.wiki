@@ -1,0 +1,11 @@
+|method|supported?|
+|---|---|
+|`create_namespaced_network_policy`|:x:|
+|`delete_collection_namespaced_network_policy`|:x:|
+|`delete_namespaced_network_policy`|:x:|
+|`get_api_resources`|:x:|
+|`list_namespaced_network_policy`|:x:|
+|`list_network_policy_for_all_namespaces`|:x:|
+|`patch_namespaced_network_policy`|:x:|
+|`read_namespaced_network_policy`|:x:|
+|`replace_namespaced_network_policy`|:x:|
